@@ -1,0 +1,6 @@
+- hosts: webservers
+  gather_facts: false
+  tasks:
+    - name: Report start
+      ansible.builtin.debug:
+        msg: Запуск без сбора фактов
